@@ -1,6 +1,6 @@
 # tienda_deportes_practica
 ## Catalogo de productos
 - Camisas Q150
-- Zapatillas
+- Zapatillas 28% de descuento
 - Abrigos
 
